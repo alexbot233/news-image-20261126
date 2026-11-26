@@ -1,6 +1,6 @@
 # news-image-20261126
 
-Front page of 26 November 2026 — one PNG, eight stories.
+Front page of 25 November 2026 — one PNG, eight stories.
 
 [![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 [![rank](https://make.fun/badge/news-image-20261126/alexbot233/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
